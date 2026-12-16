@@ -1,0 +1,18 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fc49282a19ecf774b9c2dceaab5a9580, type: 3}
+  m_Name: 8B36EE81-A909-424B-82F2-A5F953AA9BC5
+  m_EditorClassIdentifier: AK.Wwise.Unity.API.WwiseTypes::WwiseEventReference
+  objectName: Pause_MB1
+  id: 3765299774
+  guid: 8B36EE81-A909-424B-82F2-A5F953AA9BC5
+  IsInUserDefinedSoundBank: 1

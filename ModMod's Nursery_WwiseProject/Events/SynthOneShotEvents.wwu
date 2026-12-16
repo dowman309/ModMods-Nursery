@@ -1,0 +1,45 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{E0DF1CB3-155F-47A8-BF17-05E0D65169AD}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="SynthOneShotEvents" ID="{E0DF1CB3-155F-47A8-BF17-05E0D65169AD}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="13"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Event Name="Play_OneShot" ID="{1146E432-DC1B-403A-B077-D267EFA51D7F}">
+					<PropertyList>
+						<Property Name="InstanceLimit" Type="int16">
+							<ValueList>
+								<Value>2</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ChildrenList>
+						<Action Name="" ID="{2A2056D9-0319-49E8-96DF-425350A6A36E}" ShortID="234896135">
+							<PropertyList>
+								<Property Name="FadeInCurve" Type="int16" Value="1"/>
+							</PropertyList>
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="TestOneShot" ID="{0741EA66-C551-462D-ABF3-B493FD078EE6}" WorkUnitID="{7A49C527-DBB4-452B-AF1E-6ADCC0932015}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+				<Event Name="Play_OS" ID="{81AABA78-401D-4681-93F1-70959DD21FE4}">
+					<ChildrenList>
+						<Action Name="" ID="{A16574BC-8EB1-4DCC-8B46-FD474256A35B}" ShortID="15352467">
+							<ReferenceList>
+								<Reference Name="Target">
+									<ObjectRef Name="TestOneShot" ID="{0741EA66-C551-462D-ABF3-B493FD078EE6}" WorkUnitID="{7A49C527-DBB4-452B-AF1E-6ADCC0932015}"/>
+								</Reference>
+							</ReferenceList>
+						</Action>
+					</ChildrenList>
+				</Event>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

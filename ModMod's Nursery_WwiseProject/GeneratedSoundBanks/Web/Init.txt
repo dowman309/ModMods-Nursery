@@ -1,0 +1,16 @@
+Audio Bus	ID	Name			Wwise Object Path	Notes
+	1003945876	MBSynthBus			\Default Work Unit\Main Audio Bus\MBSynthBus	
+	1309145787	OneShotBus			\Default Work Unit\Main Audio Bus\OneShotBus	
+	2246998526	Main Audio Bus			\Default Work Unit\Main Audio Bus	
+
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	2312735470	Compressor			\Default Work Unit\Main Audio Bus\Compressor	
+
+Effect plug-ins	ID	Name	Type				Notes
+	418265525	Gentle_Program_Compressor_Minus_14dB_RMS	Wwise Compressor			
+	1416967478	All_Buttons_IN	Wwise Compressor			
+
+Audio Devices	ID	Name	Type				Notes
+	2317455096	No_Output	No Output			
+	3859886410	System	System			
+

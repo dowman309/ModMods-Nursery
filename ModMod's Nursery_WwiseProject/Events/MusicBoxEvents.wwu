@@ -1,0 +1,160 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{0AA47126-63D3-4706-A987-0FCFB30E1870}" SchemaVersion="139">
+	<Events>
+		<WorkUnit Name="MusicBoxEvents" ID="{0AA47126-63D3-4706-A987-0FCFB30E1870}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="1"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Folder Name="MBEvents" ID="{CE59A1F3-B9C8-48BC-B119-3B0D66C42707}" ShortID="297261044">
+					<ChildrenList>
+						<Event Name="Play_MB1" ID="{395B76D3-5ABF-460B-A1B2-C5C59710A2CF}">
+							<ChildrenList>
+								<Action Name="" ID="{F3416B26-637A-4B47-8AD6-A7A756E933BF}" ShortID="421229900">
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Loop_MB1" ID="{48E8E756-70F2-45E7-859F-CE81FA5C1D86}" WorkUnitID="{72592878-879C-49F0-9DCB-E2035F2E8D2F}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Pause_MB1" ID="{8B36EE81-A909-424B-82F2-A5F953AA9BC5}">
+							<ChildrenList>
+								<Action Name="" ID="{666EA810-F787-4673-9D0B-FFF0437E81F2}" ShortID="188409430">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="7"/>
+										<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.25"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Loop_MB1" ID="{48E8E756-70F2-45E7-859F-CE81FA5C1D86}" WorkUnitID="{72592878-879C-49F0-9DCB-E2035F2E8D2F}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Event Name="Resume_MB1" ID="{BEBBA607-710D-447E-839A-1CBF3AFCA4BA}">
+							<ChildrenList>
+								<Action Name="" ID="{49DDA67B-6E94-4C35-8095-B210EB55176C}" ShortID="48719649">
+									<PropertyList>
+										<Property Name="ActionType" Type="int16" Value="9"/>
+										<Property Name="FadeInCurve" Type="int16" Value="1"/>
+										<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+									</PropertyList>
+									<ReferenceList>
+										<Reference Name="Target">
+											<ObjectRef Name="Loop_MB1" ID="{48E8E756-70F2-45E7-859F-CE81FA5C1D86}" WorkUnitID="{72592878-879C-49F0-9DCB-E2035F2E8D2F}"/>
+										</Reference>
+									</ReferenceList>
+								</Action>
+							</ChildrenList>
+						</Event>
+						<Folder Name="Mutes_MB1" ID="{AB71E80C-DC37-4D6B-AC5F-B26E556EEFF9}" ShortID="243630229">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="14"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Event Name="Mute_S1" ID="{9A4305ED-6717-4F59-8694-5D9C8B6F1B3F}">
+									<ChildrenList>
+										<Action Name="" ID="{E39E0794-3C18-47D0-B61B-63C8E6B171AF}" ShortID="316370835">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="4"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="MusicBox1-Synth1" ID="{A0041ABA-B599-44B3-947B-6DC7528253C5}" WorkUnitID="{72592878-879C-49F0-9DCB-E2035F2E8D2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Unmute_S1" ID="{2C2EA446-AC73-46BE-A3E7-EB2851D46229}">
+									<ChildrenList>
+										<Action Name="" ID="{125515E8-35D5-46C6-9757-FB3CCFF22D94}" ShortID="1000699254">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="5"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="MusicBox1-Synth1" ID="{A0041ABA-B599-44B3-947B-6DC7528253C5}" WorkUnitID="{72592878-879C-49F0-9DCB-E2035F2E8D2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Mute_S2" ID="{DF69A71B-110C-46F7-A0E0-71B45223045C}">
+									<ChildrenList>
+										<Action Name="" ID="{C0EE1223-AFD7-4D51-AD8E-5C3156848E1D}" ShortID="557283330">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="4"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="MusicBox1-Synth2" ID="{CA77B6C1-C00C-49EC-A647-BD86A9D75D35}" WorkUnitID="{72592878-879C-49F0-9DCB-E2035F2E8D2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Unmute_S2" ID="{F0A669D2-EC9F-4CE3-A07A-5BF02F567DF3}">
+									<ChildrenList>
+										<Action Name="" ID="{8D5E1091-6F49-4661-B46F-DD75234A9C4F}" ShortID="784216910">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="5"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="MusicBox1-Synth2" ID="{CA77B6C1-C00C-49EC-A647-BD86A9D75D35}" WorkUnitID="{72592878-879C-49F0-9DCB-E2035F2E8D2F}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Mute_S3" ID="{78C65FD0-1948-4171-9779-4028FE5BC51B}">
+									<ChildrenList>
+										<Action Name="" ID="{30167314-56A0-487D-8CFA-688266844F9D}" ShortID="1015105685">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="38"/>
+												<Property Name="FadeInCurve" Type="int16" Value="1"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+												<Property Name="Volume" Type="Real64" Value="-96"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="S3_Volume" ID="{DD356E6E-9D8C-49DC-8675-B9EDED86A060}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+								<Event Name="Unmute_S3" ID="{E641A45D-45D9-427D-B4EB-48DF4AA8EB0C}">
+									<ChildrenList>
+										<Action Name="" ID="{0FAF88CE-CBB3-4D11-844B-419B8AB719F2}" ShortID="365970067">
+											<PropertyList>
+												<Property Name="ActionType" Type="int16" Value="38"/>
+												<Property Name="FadeInCurve" Type="int16" Value="1"/>
+												<Property Name="FadeOutCurve" Type="int16" Value="1"/>
+												<Property Name="FadeTime" Type="Real64" Value="0.5"/>
+												<Property Name="GameParameterValue" Type="Real64" Value="100"/>
+											</PropertyList>
+											<ReferenceList>
+												<Reference Name="Target">
+													<ObjectRef Name="S3_Volume" ID="{DD356E6E-9D8C-49DC-8675-B9EDED86A060}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+												</Reference>
+											</ReferenceList>
+										</Action>
+									</ChildrenList>
+								</Event>
+							</ChildrenList>
+						</Folder>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</Events>
+</WwiseDocument>

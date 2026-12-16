@@ -1,0 +1,52 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{B4FF07DB-1046-4E9B-B45D-D9B71CE5BD0A}" SchemaVersion="139">
+	<Busses>
+		<WorkUnit Name="Default Work Unit" ID="{B4FF07DB-1046-4E9B-B45D-D9B71CE5BD0A}" PersistMode="Standalone">
+			<ChildrenList>
+				<Bus Name="Main Audio Bus" ID="{1514A4D8-1DA6-412A-A17E-75CA0C2149F3}">
+					<ReferenceList>
+						<Reference Name="AudioDevice" PluginName="System" CompanyID="0" PluginID="174" PluginType="7">
+							<ObjectRef Name="System" ID="{BFA21B23-BB34-4FF9-9D6B-396ADB218E87}" WorkUnitID="{426506C9-17EA-48B3-9D00-BFC3ABD79012}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<Bus Name="OneShotBus" ID="{923E2FE8-E69C-4263-92E2-3CA4B08CEFC0}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="13"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+						</Bus>
+						<Bus Name="MBSynthBus" ID="{D49B0FAF-2DB6-42C9-815B-7F9E14CEDD40}">
+							<PropertyList>
+								<Property Name="Color" Type="int16" Value="1"/>
+								<Property Name="OverrideColor" Type="bool" Value="True"/>
+							</PropertyList>
+							<ChildrenList>
+								<Bus Name="Synth3Bus" ID="{906593C0-9DA1-4A50-B260-F6F4C62D9622}">
+									<PropertyList>
+										<Property Name="BusVolume" Type="Real64">
+											<ValueList>
+												<Value>-3</Value>
+											</ValueList>
+										</Property>
+									</PropertyList>
+								</Bus>
+							</ChildrenList>
+							<ObjectLists>
+								<ObjectList Name="Effects">
+									<EffectSlot Name="" ID="{FD48BAE1-4042-4C5C-B7C9-91DE60AF56F2}" ShortID="297396763">
+										<ReferenceList>
+											<Reference Name="Effect" PluginName="Wwise Compressor" CompanyID="0" PluginID="108" PluginType="3">
+												<ObjectRef Name="Gentle_Program_Compressor_Minus_14dB_RMS" ID="{1595E6B0-DD58-4363-A3F0-DF0C96EC7C17}" WorkUnitID="{E8613F7D-BAD3-45CD-A3ED-505576F31277}"/>
+											</Reference>
+										</ReferenceList>
+									</EffectSlot>
+								</ObjectList>
+							</ObjectLists>
+						</Bus>
+					</ChildrenList>
+				</Bus>
+			</ChildrenList>
+		</WorkUnit>
+	</Busses>
+</WwiseDocument>

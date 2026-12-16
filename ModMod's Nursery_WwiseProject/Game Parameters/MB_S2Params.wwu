@@ -1,0 +1,83 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}" SchemaVersion="139">
+	<GameParameters>
+		<WorkUnit Name="MB_S2Params" ID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="1"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Folder Name="S2_ADSRParams" ID="{F79BEDB1-DCA7-4926-AE93-4907D3C59A1E}" ShortID="891214576">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="14"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<GameParameter Name="S2_SustainParam" ID="{372C4335-A170-4105-BFB9-8F3E24C62FB3}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="100"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="S2_DecayParam" ID="{F76455CB-0F68-4AEE-946E-1A8C8A3DDED2}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0.1"/>
+								<Property Name="Max" Type="Real64" Value="5"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="S2_AttackParam" ID="{7F3CA759-2EDB-44F4-9C67-1B1CE9931641}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0.01"/>
+								<Property Name="Max" Type="Real64" Value="2"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+								<Property Name="SlewRateUp" Type="Real64" Value="6"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="S2_ReleaseParam" ID="{2FA8124F-C174-4E59-8EF8-14515F9C739C}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0.1"/>
+								<Property Name="Max" Type="Real64" Value="10"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+							</PropertyList>
+						</GameParameter>
+					</ChildrenList>
+				</Folder>
+				<GameParameter Name="S2_CWaveTypeParam" ID="{408EFA22-D664-4BCC-8E5C-97962E3BE851}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="5"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="S2_IMParam" ID="{C1C57FB0-C57B-4BE0-B93E-18A659BC7ED4}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="S2_MWaveTypeParam" ID="{8F2DFBA2-07C7-4042-80F0-22EE687C3019}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="4"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="S2_RatioParam" ID="{2A3E7EC2-033D-4BA1-8324-00DAEC382E22}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="8"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="36"/>
+						<Property Name="Min" Type="Real64" Value="-36"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+						<Property Name="SlewRateDown" Type="Real64" Value="9"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

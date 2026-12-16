@@ -1,0 +1,23 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{35867CC7-C90E-4FAD-BAB7-029A37886B61}" SchemaVersion="139">
+	<SoundBanks>
+		<WorkUnit Name="Default Work Unit" ID="{35867CC7-C90E-4FAD-BAB7-029A37886B61}" PersistMode="Standalone">
+			<ChildrenList>
+				<SoundBank Name="Main" ID="{9E8D1A8F-6B62-4065-B8B1-A14EE8E63BA5}">
+					<ObjectInclusionList>
+						<ObjectRef Name="Play_OneShot" ID="{1146E432-DC1B-403A-B077-D267EFA51D7F}" WorkUnitID="{E0DF1CB3-155F-47A8-BF17-05E0D65169AD}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Mute_S3" ID="{78C65FD0-1948-4171-9779-4028FE5BC51B}" WorkUnitID="{0AA47126-63D3-4706-A987-0FCFB30E1870}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Pause_MB1" ID="{8B36EE81-A909-424B-82F2-A5F953AA9BC5}" WorkUnitID="{0AA47126-63D3-4706-A987-0FCFB30E1870}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Unmute_S3" ID="{E641A45D-45D9-427D-B4EB-48DF4AA8EB0C}" WorkUnitID="{0AA47126-63D3-4706-A987-0FCFB30E1870}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Resume_MB1" ID="{BEBBA607-710D-447E-839A-1CBF3AFCA4BA}" WorkUnitID="{0AA47126-63D3-4706-A987-0FCFB30E1870}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_MB1" ID="{395B76D3-5ABF-460B-A1B2-C5C59710A2CF}" WorkUnitID="{0AA47126-63D3-4706-A987-0FCFB30E1870}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Play_OS" ID="{81AABA78-401D-4681-93F1-70959DD21FE4}" WorkUnitID="{E0DF1CB3-155F-47A8-BF17-05E0D65169AD}" Origin="Manual" Filter="7"/>
+						<ObjectRef Name="Mutes_MB1" ID="{AB71E80C-DC37-4D6B-AC5F-B26E556EEFF9}" WorkUnitID="{0AA47126-63D3-4706-A987-0FCFB30E1870}" Origin="Manual" Filter="7"/>
+					</ObjectInclusionList>
+					<ObjectExclusionList/>
+					<GameSyncExclusionList/>
+				</SoundBank>
+			</ChildrenList>
+		</WorkUnit>
+	</SoundBanks>
+</WwiseDocument>

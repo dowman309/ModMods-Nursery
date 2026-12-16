@@ -1,0 +1,49 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Linux",
+  "BasePlatform": "Linux",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "2312735470",
+    "Type": "Bus",
+    "GUID": "{A2A36D81-8529-4AE8-846B-93ACFDB203A6}",
+    "Language": "SFX",
+    "Hash": "{5A722F82-214B-66A1-A27F-30F3DD7A00DA}",
+    "ObjectPath": "Compressor",
+    "ShortName": "Compressor",
+    "Path": "Bus/Compressor.bnk",
+    "Plugins": {
+     "ShareSets": [
+      {
+       "Id": "1416967478",
+       "Name": "All_Buttons_IN",
+       "ObjectPath": "\\Effects\\Factory Effects\\Compressor\\All_Buttons_IN",
+       "GUID": "{E5FFEBA7-4F6F-421E-ABB7-286C011BD0C8}",
+       "LibName": "Wwise Compressor",
+       "LibId": "7077891"
+      }
+     ]
+    },
+    "AuxBusses": [
+     {
+      "Id": "2312735470",
+      "Name": "Compressor",
+      "ObjectPath": "\\Busses\\Default Work Unit\\Main Audio Bus\\Compressor",
+      "GUID": "{A2A36D81-8529-4AE8-846B-93ACFDB203A6}",
+      "Color": "19",
+      "PluginRefs": {
+       "ShareSets": [
+        {
+         "Id": "1416967478"
+        }
+       ]
+      }
+     }
+    ]
+   }
+  ],
+  "FileHash": "{EBCBF4D5-1684-01B3-40BE-B394597D9D6E}"
+ }
+}

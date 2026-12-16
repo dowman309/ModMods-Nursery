@@ -1,0 +1,80 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{02C64010-5D65-41EE-9163-255CFD4A6897}" SchemaVersion="139">
+	<GameParameters>
+		<WorkUnit Name="OS_FMParams" ID="{02C64010-5D65-41EE-9163-255CFD4A6897}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="13"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<GameParameter Name="OS_IMParam" ID="{87989F7E-03E4-45D1-BC77-6502D497A60E}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="OS_RatioParam" ID="{63AAA645-4F6A-4C13-8278-3494D20DD3A5}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="8"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="36"/>
+						<Property Name="Min" Type="Real64" Value="-36"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+						<Property Name="SlewRateDown" Type="Real64" Value="9"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="OS_CWaveTypeParam" ID="{9206ECCB-FC1F-4DED-B4D6-AB1BA6240BB5}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="5"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="OS_MWaveTypeParam" ID="{DBE55D33-335D-497A-A726-AE7AA47B6F83}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="4"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<Folder Name="OS_ADSRParams" ID="{EC3A0FD0-6525-4EA7-9E95-73F702418EE1}" ShortID="40808614">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="26"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<GameParameter Name="OS_SustainParam" ID="{96692621-2B3D-4799-BFDE-DD8B0F7FE833}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="OS_DecayParam" ID="{8EAB6081-AC0D-4E45-A854-9D485E7DC858}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+								<Property Name="Max" Type="Real64" Value="5"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="OS_AttackParam" ID="{32B30E2F-C48F-4B58-8D64-05EF331E2CF8}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0.01"/>
+								<Property Name="Max" Type="Real64" Value="2"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+								<Property Name="SlewRateUp" Type="Real64" Value="6"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="OS_ReleaseParam" ID="{31AAB20D-0C71-4727-A15E-06E488666BCF}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0"/>
+								<Property Name="Max" Type="Real64" Value="10"/>
+							</PropertyList>
+						</GameParameter>
+					</ChildrenList>
+				</Folder>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

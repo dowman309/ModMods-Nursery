@@ -1,0 +1,6 @@
+Auxiliary Bus	ID	Name			Wwise Object Path	Notes
+	2312735470	Compressor			\Default Work Unit\Main Audio Bus\Compressor	
+
+Effect plug-ins	ID	Name	Type				Notes
+	1416967478	All_Buttons_IN	Wwise Compressor			
+

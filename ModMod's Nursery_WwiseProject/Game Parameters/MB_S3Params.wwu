@@ -1,0 +1,88 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}" SchemaVersion="139">
+	<GameParameters>
+		<WorkUnit Name="MB_S3Params" ID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="1"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Folder Name="S3_ADSRParams" ID="{E13BA6A3-5E25-4CA8-B8AE-F1737F8778FD}" ShortID="977762049">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="14"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+					<ChildrenList>
+						<GameParameter Name="S3_SustainParam" ID="{1EA15328-9F89-41ED-BE40-DE7C0275554D}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="100"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="S3_DecayParam" ID="{5185285F-D4D1-4A4E-8817-8623F97032E5}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0.1"/>
+								<Property Name="Max" Type="Real64" Value="5"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="S3_AttackParam" ID="{3B8B35DD-4357-40E4-8175-9C1D065EBF55}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0.01"/>
+								<Property Name="Max" Type="Real64" Value="2"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+								<Property Name="SlewRateUp" Type="Real64" Value="6"/>
+							</PropertyList>
+						</GameParameter>
+						<GameParameter Name="S3_ReleaseParam" ID="{B33BB78D-9483-4B63-AE50-14419DA0948A}">
+							<PropertyList>
+								<Property Name="InitialValue" Type="Real64" Value="0.1"/>
+								<Property Name="Max" Type="Real64" Value="10"/>
+								<Property Name="RTPCRamping" Type="int16" Value="1"/>
+							</PropertyList>
+						</GameParameter>
+					</ChildrenList>
+				</Folder>
+				<GameParameter Name="S3_CWaveTypeParam" ID="{7D93A172-F093-42C0-BF89-EEB69E1CCEDB}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="5"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="S3_IMParam" ID="{A3F72385-4320-4B9A-8508-76AAA37B2E17}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="10"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="S3_MWaveTypeParam" ID="{6D99E10F-ABFF-44CF-BE67-0F27DD51F1FF}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="4"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="4"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="S3_RatioParam" ID="{6AC9AC60-AE52-4601-A801-DE829DB47088}">
+					<PropertyList>
+						<Property Name="Color" Type="int16" Value="8"/>
+						<Property Name="InitialValue" Type="Real64" Value="0"/>
+						<Property Name="Max" Type="Real64" Value="36"/>
+						<Property Name="Min" Type="Real64" Value="-36"/>
+						<Property Name="OverrideColor" Type="bool" Value="True"/>
+						<Property Name="RTPCRamping" Type="int16" Value="1"/>
+						<Property Name="SlewRateDown" Type="Real64" Value="9"/>
+					</PropertyList>
+				</GameParameter>
+				<GameParameter Name="S3_Volume" ID="{DD356E6E-9D8C-49DC-8675-B9EDED86A060}">
+					<PropertyList>
+						<Property Name="InitialValue" Type="Real64" Value="100"/>
+					</PropertyList>
+				</GameParameter>
+			</ChildrenList>
+		</WorkUnit>
+	</GameParameters>
+</WwiseDocument>

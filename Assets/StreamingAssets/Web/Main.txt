@@ -1,0 +1,64 @@
+Event	ID	Name			Wwise Object Path	Notes
+	2116836345	Mute_S1			\MusicBoxEvents\MBEvents\Mutes_MB1\Mute_S1	
+	2116836346	Mute_S2			\MusicBoxEvents\MBEvents\Mutes_MB1\Mute_S2	
+	2116836347	Mute_S3			\MusicBoxEvents\MBEvents\Mutes_MB1\Mute_S3	
+	2272342376	Play_MB1			\MusicBoxEvents\MBEvents\Play_MB1	
+	2413855016	Play_OS			\SynthOneShotEvents\Play_OS	
+	3460496640	Unmute_S3			\MusicBoxEvents\MBEvents\Mutes_MB1\Unmute_S3	
+	3460496641	Unmute_S2			\MusicBoxEvents\MBEvents\Mutes_MB1\Unmute_S2	
+	3460496642	Unmute_S1			\MusicBoxEvents\MBEvents\Mutes_MB1\Unmute_S1	
+	3648178659	Resume_MB1			\MusicBoxEvents\MBEvents\Resume_MB1	
+	3765299774	Pause_MB1			\MusicBoxEvents\MBEvents\Pause_MB1	
+	4141769778	Play_OneShot			\SynthOneShotEvents\Play_OneShot	
+
+Game Parameter	ID	Name			Wwise Object Path	Notes
+	10413577	S3_AttackParam			\MB_S3Params\S3_ADSRParams\S3_AttackParam	
+	43861799	OS_IMParam			\OS_FMParams\OS_IMParam	
+	262479060	S2_AttackParam			\MB_S2Params\S2_ADSRParams\S2_AttackParam	
+	457201137	S2_RatioParam			\MB_S2Params\S2_RatioParam	
+	495913212	S3_ReleaseParam			\MB_S3Params\S3_ADSRParams\S3_ReleaseParam	
+	640408421	OS_AttackParam			\OS_FMParams\OS_ADSRParams\OS_AttackParam	
+	640557029	S3_CWaveTypeParam			\MB_S3Params\S3_CWaveTypeParam	
+	733504135	S3_DecayParam			\MB_S3Params\S3_ADSRParams\S3_DecayParam	
+	980333359	S2_ReleaseParam			\MB_S2Params\S2_ADSRParams\S2_ReleaseParam	
+	1059327262	S2_CWaveTypeParam			\MB_S2Params\S2_CWaveTypeParam	
+	1190888467	S1_CWaveTypeParam			\MB_S1Params\S1_CWaveTypeParam	
+	1484693079	OS_MWaveTypeParam			\OS_FMParams\OS_MWaveTypeParam	
+	1702413214	S1_ReleaseParam			\MB_S1Params\S1_ADSRParams\S1_ReleaseParam	
+	1735956026	OS_RatioParam			\OS_FMParams\OS_RatioParam	
+	1990767424	S1_RatioParam			\MB_S1Params\S1_RatioParam	
+	2062641147	OS_DecayParam			\OS_FMParams\OS_ADSRParams\OS_DecayParam	
+	2269155584	S3_Volume			\MB_S3Params\S3_Volume	
+	2304086305	S1_IMParam			\MB_S1Params\S1_IMParam	
+	2570513792	OS_SustainParam			\OS_FMParams\OS_ADSRParams\OS_SustainParam	
+	2888793062	S2_IMParam			\MB_S2Params\S2_IMParam	
+	3009308356	S2_DecayParam			\MB_S2Params\S2_ADSRParams\S2_DecayParam	
+	3300495075	S3_IMParam			\MB_S3Params\S3_IMParam	
+	3350690381	S1_DecayParam			\MB_S1Params\S1_ADSRParams\S1_DecayParam	
+	3415552737	OS_CWaveTypeParam			\OS_FMParams\OS_CWaveTypeParam	
+	3436971268	S3_SustainParam			\MB_S3Params\S3_ADSRParams\S3_SustainParam	
+	3589518706	S1_SustainParam			\MB_S1Params\S1_ADSRParams\S1_SustainParam	
+	3607656159	S1_AttackParam			\MB_S1Params\S1_ADSRParams\S1_AttackParam	
+	3837419364	S2_MWaveTypeParam			\MB_S2Params\S2_MWaveTypeParam	
+	4061679504	OS_ReleaseParam			\OS_FMParams\OS_ADSRParams\OS_ReleaseParam	
+	4070474391	S2_SustainParam			\MB_S2Params\S2_ADSRParams\S2_SustainParam	
+	4088943974	S3_RatioParam			\MB_S3Params\S3_RatioParam	
+	4170538547	S3_MWaveTypeParam			\MB_S3Params\S3_MWaveTypeParam	
+
+Modulator Envelope	ID	Name			Wwise Object Path	Notes
+	34629266	Modulator Envelope (Custom)				
+	399121913	Modulator Envelope (Custom)				
+	506527014	Modulator Envelope (Custom)				
+	672228870	Modulator Envelope (Custom)				
+
+Source plug-ins	ID	Name	Type		Wwise Object Path	Notes
+	141292016	Synth One	Wwise Synth One		\Containers\SynthMB\MBSynth1\Synth One	
+	539827724	Synth One	Wwise Synth One		\Containers\SynthOneShots\TestOneShot\Synth One	
+	633385054	Synth One	Wwise Synth One		\Containers\SynthMB\MBSynth3\Synth One	
+	819266136	Synth One	Wwise Synth One		\Containers\SynthMB\MBSynth2\Synth One	
+
+In Memory Audio	ID	Name	Audio source file		Wwise Object Path	Notes	Data Size
+	118785704	MusicBox1-Synth3	.cache\B9\{B92868D8-63CC-BC2D-CADC-C3F30A2501EF}.wem		\Containers\MusicBoxes\MB1\Loop_MB1\MB1\MusicBox1-Synth3		424
+	151583662	MusicBox1-Synth2	.cache\75\{756327B4-D5B4-F325-8120-AACA9E02DCA7}.wem		\Containers\MusicBoxes\MB1\Loop_MB1\MB1\MusicBox1-Synth2		390
+	273804497	MusicBox1-Synth1	.cache\76\{765B0549-846B-9F19-3965-B539264FB3A6}.wem		\Containers\MusicBoxes\MB1\Loop_MB1\MB1\MusicBox1-Synth1		344
+

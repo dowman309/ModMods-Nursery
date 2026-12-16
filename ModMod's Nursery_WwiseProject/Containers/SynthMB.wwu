@@ -1,0 +1,1101 @@
+<?xml version="1.0" encoding="utf-8"?>
+<WwiseDocument Type="WorkUnit" ID="{627B6441-08E8-4E2C-8486-55EAA0B30648}" SchemaVersion="139">
+	<Containers>
+		<WorkUnit Name="SynthMB" ID="{627B6441-08E8-4E2C-8486-55EAA0B30648}" PersistMode="Standalone">
+			<PropertyList>
+				<Property Name="Color" Type="int16" Value="1"/>
+				<Property Name="OverrideColor" Type="bool" Value="True"/>
+			</PropertyList>
+			<ChildrenList>
+				<Sound Name="MBSynth1" ID="{F5CCC2CD-8C82-4D6F-A49A-43BE171347D7}" ShortID="166961212">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-6</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1392A466-5FB8-4C20-8920-41F593291A77}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="MBSynthBus" ID="{D49B0FAF-2DB6-42C9-815B-7F9E14CEDD40}" WorkUnitID="{B4FF07DB-1046-4E9B-B45D-D9B71CE5BD0A}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<SourcePlugin Name="Synth One" ID="{5E7D9292-F3D8-4240-95D2-C215DDBB5145}" ShortID="141292016" PluginName="Wwise Synth One" CompanyID="0" PluginID="148">
+							<PropertyList>
+								<Property Name="FrequencyMode" Type="int32" Value="1"/>
+								<Property Name="Osc2Level" Type="Real32" Value="-96"/>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<RTPC Name="" ID="{59003E1E-DFF7-402A-A6AD-D07CCEDD064E}" ShortID="606461063">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="OutputLevel"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<Custom>
+													<ModulatorEnvelope Name="Modulator Envelope (Custom)" ID="{E58BAE61-413C-43C0-8200-4323AACE3250}" ShortID="506527014">
+														<PropertyList>
+															<Property Name="EnvelopeAttackTime" Type="Real64" Value="0.01"/>
+														</PropertyList>
+														<ObjectLists>
+															<ObjectList Name="RTPC">
+																<RTPC Name="" ID="{02867AC0-EC88-49B4-AE7A-989036738F16}" ShortID="555699110">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeAttackTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S1_AttackParam" ID="{56556BE6-FDA0-45D9-8827-7E4AB1FB0625}" WorkUnitID="{1B900BEC-C088-4829-93D3-CCE3853D11BF}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{8CB3D498-4ECB-449D-A2F1-8C59C6DF5091}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.2</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>2</XPos>
+																							<YPos>2</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{25A43EB7-A748-4D66-9472-E1445F74869F}" ShortID="265221895">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeDecayTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S1_DecayParam" ID="{5E9282EF-976A-415B-A1D5-05D997EA0430}" WorkUnitID="{1B900BEC-C088-4829-93D3-CCE3853D11BF}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{6050E1A2-663A-4F32-9D2D-65EDA3C595E9}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.2</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>5</XPos>
+																							<YPos>5</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{AD514779-C644-440B-8B85-41C8C12D0416}" ShortID="807217506">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeReleaseTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S1_ReleaseParam" ID="{EE99964F-6D8C-4184-AA34-B4DEAFD0F97B}" WorkUnitID="{1B900BEC-C088-4829-93D3-CCE3853D11BF}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{5AFF4B5D-3292-45AF-A6AC-9111C5CEC142}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.5</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>10</XPos>
+																							<YPos>10</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{EE22C34F-1471-4103-B404-82F6658C8740}" ShortID="917022571">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeSustainLevel"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S1_SustainParam" ID="{F77A93B4-B2C1-4AFA-91FF-F078CD5E5E34}" WorkUnitID="{1B900BEC-C088-4829-93D3-CCE3853D11BF}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{99EA757F-C8CD-4C60-8315-C096E63CFC7A}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>100</XPos>
+																							<YPos>100</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+															</ObjectList>
+														</ObjectLists>
+													</ModulatorEnvelope>
+												</Custom>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{945DE593-3F2E-4E19-B95A-3B968D838199}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-96</YPos>
+																<Flags>21</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>0</YPos>
+																<Flags>53</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{14643C4D-6226-458C-B003-A485B8CE3647}" ShortID="564360438">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="FmAmount"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S1_IMParam" ID="{BC5FB599-115E-4A25-95F9-2721ED7BDFA1}" WorkUnitID="{1B900BEC-C088-4829-93D3-CCE3853D11BF}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{5F892CDA-1181-408B-8C74-2C77BD1B1F58}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="1"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>100</XPos>
+																<YPos>100</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{84DCCDA4-96B7-4313-A80D-CC89D819F8F2}" ShortID="975069609">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc1Waveform"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S1_CWaveTypeParam" ID="{BAFA251A-E3EC-4C97-9C66-A1AE4CDC4907}" WorkUnitID="{1B900BEC-C088-4829-93D3-CCE3853D11BF}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{68007BAE-1F14-47A5-A20E-54E4CF5BAEF8}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>1</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>2</XPos>
+																<YPos>2</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>3</XPos>
+																<YPos>3</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>4</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{6300672A-C734-4752-B78F-21D35E2779EF}" ShortID="1068668147">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc2Waveform"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S1_CWaveTypeParam" ID="{BAFA251A-E3EC-4C97-9C66-A1AE4CDC4907}" WorkUnitID="{1B900BEC-C088-4829-93D3-CCE3853D11BF}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{566C682F-0B66-4055-9E42-8AF484730D09}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>1</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>2</XPos>
+																<YPos>2</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>3</XPos>
+																<YPos>3</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>4</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{34E42B01-6D8D-4EE6-9EE3-073A4211A69A}" ShortID="39276304">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc2Transpose"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S1_RatioParam" ID="{6D85B8B3-E2C2-47C3-B452-E9453447FCD0}" WorkUnitID="{1B900BEC-C088-4829-93D3-CCE3853D11BF}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{0AE78276-9693-4355-BF98-66C7823CBAF4}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>-36</XPos>
+																<YPos>-3600</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>36</XPos>
+																<YPos>3600</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</ObjectList>
+							</ObjectLists>
+							<Language>SFX</Language>
+						</SourcePlugin>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Synth One" ID="{5E7D9292-F3D8-4240-95D2-C215DDBB5145}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="MBSynth2" ID="{440171F6-E1DD-44BF-84C5-223C9A7D7967}" ShortID="671511085">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-6</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1392A466-5FB8-4C20-8920-41F593291A77}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="MBSynthBus" ID="{D49B0FAF-2DB6-42C9-815B-7F9E14CEDD40}" WorkUnitID="{B4FF07DB-1046-4E9B-B45D-D9B71CE5BD0A}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<SourcePlugin Name="Synth One" ID="{E6595D6C-42A5-4640-841C-BB1C0093FAF3}" ShortID="819266136" PluginName="Wwise Synth One" CompanyID="0" PluginID="148">
+							<PropertyList>
+								<Property Name="FrequencyMode" Type="int32" Value="1"/>
+								<Property Name="Osc2Level" Type="Real32" Value="-96"/>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<RTPC Name="" ID="{2B87B22E-D62E-4BAE-8E69-47B9451DB374}" ShortID="278108800">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="OutputLevel"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<Custom>
+													<ModulatorEnvelope Name="Modulator Envelope (Custom)" ID="{545E2F43-8EA7-411B-8E0B-DDC85B5DD1ED}" ShortID="34629266">
+														<PropertyList>
+															<Property Name="EnvelopeAttackTime" Type="Real64" Value="0.01"/>
+														</PropertyList>
+														<ObjectLists>
+															<ObjectList Name="RTPC">
+																<RTPC Name="" ID="{10CAFC80-C7A6-401F-A394-959311F96CC8}" ShortID="989749322">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeAttackTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S2_AttackParam" ID="{7F3CA759-2EDB-44F4-9C67-1B1CE9931641}" WorkUnitID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{995A203B-2B5B-45CD-9C18-D7F38B30B14F}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.2</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>2</XPos>
+																							<YPos>2</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{2E0E32C9-9C0E-4D46-87CC-C2903ECFEB93}" ShortID="832761920">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeDecayTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S2_DecayParam" ID="{F76455CB-0F68-4AEE-946E-1A8C8A3DDED2}" WorkUnitID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{504E2979-7EF4-4C19-979D-7620C912ADE2}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.2</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>5</XPos>
+																							<YPos>5</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{75F815E9-BF97-4C1A-ABCF-8A72F3749009}" ShortID="96155213">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeReleaseTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S2_ReleaseParam" ID="{2FA8124F-C174-4E59-8EF8-14515F9C739C}" WorkUnitID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{527B00E7-6525-45C7-87E1-2B042C1093E3}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.5</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>10</XPos>
+																							<YPos>10</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{7E6871E6-FF8E-44D9-974D-2D4C698BD546}" ShortID="906690715">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeSustainLevel"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S2_SustainParam" ID="{372C4335-A170-4105-BFB9-8F3E24C62FB3}" WorkUnitID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{34DC542D-CABC-4BA1-9EE8-6A9D63CF1E0F}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>100</XPos>
+																							<YPos>100</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+															</ObjectList>
+														</ObjectLists>
+													</ModulatorEnvelope>
+												</Custom>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{633F3F2C-7B88-47B4-A125-4E88940E29E2}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-96</YPos>
+																<Flags>21</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>0</YPos>
+																<Flags>53</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{DBB4FDF6-8786-4272-BED4-B22AC94F434C}" ShortID="547796391">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="FmAmount"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S2_IMParam" ID="{C1C57FB0-C57B-4BE0-B93E-18A659BC7ED4}" WorkUnitID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{D45CF5C8-EB73-4D83-B5DD-F8EAA426A801}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="1"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>100</XPos>
+																<YPos>100</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{B504987A-6172-4DCB-BC18-EB71A0EED9DA}" ShortID="465667446">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc1Waveform"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S2_CWaveTypeParam" ID="{408EFA22-D664-4BCC-8E5C-97962E3BE851}" WorkUnitID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{B159A939-6C8C-41E1-9E58-C8585ECBF955}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>1</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>2</XPos>
+																<YPos>2</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>3</XPos>
+																<YPos>3</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>4</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{37A1BCC2-431D-415D-8FA6-DF08E28FB061}" ShortID="654665619">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc2Waveform"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S2_MWaveTypeParam" ID="{8F2DFBA2-07C7-4042-80F0-22EE687C3019}" WorkUnitID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{A13A3E15-9C53-4A07-8D8B-98601DC6142A}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>1</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>2</XPos>
+																<YPos>2</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>3</XPos>
+																<YPos>3</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>4</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{AC44033A-11FA-4083-9C00-3F9225367888}" ShortID="561216039">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc2Transpose"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S2_RatioParam" ID="{2A3E7EC2-033D-4BA1-8324-00DAEC382E22}" WorkUnitID="{DE624694-9E89-4CCF-8628-391D9A22FEBF}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{2F1707B0-A001-49D9-A964-0E5F65A3CF42}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>-36</XPos>
+																<YPos>-3600</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>36</XPos>
+																<YPos>3600</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</ObjectList>
+							</ObjectLists>
+							<Language>SFX</Language>
+						</SourcePlugin>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Synth One" ID="{E6595D6C-42A5-4640-841C-BB1C0093FAF3}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+				<Sound Name="MBSynth3" ID="{95D80F65-B913-4E61-803A-E79D9B7B53EA}" ShortID="721411761">
+					<PropertyList>
+						<Property Name="Volume" Type="Real64">
+							<ValueList>
+								<Value>-6</Value>
+							</ValueList>
+						</Property>
+					</PropertyList>
+					<ReferenceList>
+						<Reference Name="Conversion">
+							<ObjectRef Name="Default Conversion Settings" ID="{6D1B890C-9826-4384-BF07-C15223E9FB56}" WorkUnitID="{1392A466-5FB8-4C20-8920-41F593291A77}"/>
+						</Reference>
+						<Reference Name="OutputBus">
+							<ObjectRef Name="Synth3Bus" ID="{906593C0-9DA1-4A50-B260-F6F4C62D9622}" WorkUnitID="{B4FF07DB-1046-4E9B-B45D-D9B71CE5BD0A}"/>
+						</Reference>
+					</ReferenceList>
+					<ChildrenList>
+						<SourcePlugin Name="Synth One" ID="{A489E14B-79BF-4479-8D11-D4ED67F9EC0F}" ShortID="633385054" PluginName="Wwise Synth One" CompanyID="0" PluginID="148">
+							<PropertyList>
+								<Property Name="FrequencyMode" Type="int32" Value="1"/>
+								<Property Name="Osc2Level" Type="Real32" Value="-96"/>
+							</PropertyList>
+							<ObjectLists>
+								<ObjectList Name="RTPC">
+									<RTPC Name="" ID="{882D2517-6B07-42FD-914A-004296CDF8F2}" ShortID="134663992">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="OutputLevel"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<Custom>
+													<ModulatorEnvelope Name="Modulator Envelope (Custom)" ID="{F038C5CF-3FF1-46B6-BAD0-AE4590E85139}" ShortID="672228870">
+														<PropertyList>
+															<Property Name="EnvelopeAttackTime" Type="Real64" Value="0.01"/>
+														</PropertyList>
+														<ObjectLists>
+															<ObjectList Name="RTPC">
+																<RTPC Name="" ID="{E2511FAC-C075-42C6-8AD7-FCD9E854AF78}" ShortID="644626153">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeAttackTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S3_AttackParam" ID="{3B8B35DD-4357-40E4-8175-9C1D065EBF55}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{77E4AC7D-E2AE-4C07-BF96-10BB3B3BFB96}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.2</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>2</XPos>
+																							<YPos>2</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{30E63899-07B9-4132-809C-1AB360090508}" ShortID="726947713">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeDecayTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S3_DecayParam" ID="{5185285F-D4D1-4A4E-8817-8623F97032E5}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{97B837D1-F50F-457C-BA7E-2F055D5659C2}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.2</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>5</XPos>
+																							<YPos>5</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{34A1AE1E-C569-4BE9-92C9-9FD63F8A4C34}" ShortID="528611323">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeReleaseTime"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S3_ReleaseParam" ID="{B33BB78D-9483-4B63-AE50-14419DA0948A}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{01514E24-4847-4B49-A816-A3D23A36D367}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0.5</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>10</XPos>
+																							<YPos>10</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+																<RTPC Name="" ID="{A42EBCDB-0416-4EF3-9E46-D1D92A9623E8}" ShortID="869741730">
+																	<PropertyList>
+																		<Property Name="PropertyName" Type="string" Value="EnvelopeSustainLevel"/>
+																	</PropertyList>
+																	<ReferenceList>
+																		<Reference Name="ControlInput">
+																			<ObjectRef Name="S3_SustainParam" ID="{1EA15328-9F89-41ED-BE40-DE7C0275554D}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+																		</Reference>
+																		<Reference Name="Curve">
+																			<Custom>
+																				<Curve Name="" ID="{D3CD2BCF-57FC-4328-917F-7A1D8B354936}">
+																					<PropertyList>
+																						<Property Name="Flags" Type="int32" Value="1"/>
+																					</PropertyList>
+																					<PointList>
+																						<Point>
+																							<XPos>0</XPos>
+																							<YPos>0</YPos>
+																							<Flags>5</Flags>
+																						</Point>
+																						<Point>
+																							<XPos>100</XPos>
+																							<YPos>100</YPos>
+																							<Flags>37</Flags>
+																						</Point>
+																					</PointList>
+																				</Curve>
+																			</Custom>
+																		</Reference>
+																	</ReferenceList>
+																</RTPC>
+															</ObjectList>
+														</ObjectLists>
+													</ModulatorEnvelope>
+												</Custom>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{00925D24-3A54-468C-836A-A93CC3EB39C7}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-96</YPos>
+																<Flags>21</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>0</YPos>
+																<Flags>53</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{D6C3D8E4-F623-40A9-9727-CDADA14236A0}" ShortID="599113620">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="FmAmount"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S3_IMParam" ID="{A3F72385-4320-4B9A-8508-76AAA37B2E17}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{630679F6-9C39-48D0-ACD6-AAC6AC944CF2}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="1"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>100</XPos>
+																<YPos>100</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{C2A56F97-CA83-44EE-83D3-C2694987B434}" ShortID="719292818">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc1Waveform"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S3_CWaveTypeParam" ID="{7D93A172-F093-42C0-BF89-EEB69E1CCEDB}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{EF5FC706-EB10-4251-B2ED-5A497BA93F3E}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>1</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>2</XPos>
+																<YPos>2</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>3</XPos>
+																<YPos>3</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>4</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{BFBDD235-F994-4BD6-BC19-01FD95954BE0}" ShortID="44105816">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc2Waveform"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S3_MWaveTypeParam" ID="{6D99E10F-ABFF-44CF-BE67-0F27DD51F1FF}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{B5392889-BE3F-4569-A2C3-7602536EE96B}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>0</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>1</XPos>
+																<YPos>1</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>2</XPos>
+																<YPos>2</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>3</XPos>
+																<YPos>3</YPos>
+																<Flags>0</Flags>
+															</Point>
+															<Point>
+																<XPos>4</XPos>
+																<YPos>0</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{73B82E69-7308-4934-BBCC-7C28C5559135}" ShortID="735074738">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="Osc2Transpose"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S3_RatioParam" ID="{6AC9AC60-AE52-4601-A801-DE829DB47088}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{1A472D62-723F-4496-9169-C826AB32D83E}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="65537"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>-36</XPos>
+																<YPos>-3600</YPos>
+																<Flags>5</Flags>
+															</Point>
+															<Point>
+																<XPos>36</XPos>
+																<YPos>3600</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+									<RTPC Name="" ID="{6749650A-9743-4E33-983A-66B32CEF25F5}" ShortID="826801">
+										<PropertyList>
+											<Property Name="PropertyName" Type="string" Value="OutputLevel"/>
+										</PropertyList>
+										<ReferenceList>
+											<Reference Name="ControlInput">
+												<ObjectRef Name="S3_Volume" ID="{DD356E6E-9D8C-49DC-8675-B9EDED86A060}" WorkUnitID="{D4A1B3CF-D7DC-4CB5-A587-D6586F12D91A}"/>
+											</Reference>
+											<Reference Name="Curve">
+												<Custom>
+													<Curve Name="" ID="{4EC37A09-0789-4430-9835-9E448A499D10}">
+														<PropertyList>
+															<Property Name="Flags" Type="int32" Value="3"/>
+														</PropertyList>
+														<PointList>
+															<Point>
+																<XPos>0</XPos>
+																<YPos>-96</YPos>
+																<Flags>5</Flags>
+																<SegmentShape>Log1</SegmentShape>
+															</Point>
+															<Point>
+																<XPos>100</XPos>
+																<YPos>-6</YPos>
+																<Flags>37</Flags>
+															</Point>
+														</PointList>
+													</Curve>
+												</Custom>
+											</Reference>
+										</ReferenceList>
+									</RTPC>
+								</ObjectList>
+							</ObjectLists>
+							<Language>SFX</Language>
+						</SourcePlugin>
+					</ChildrenList>
+					<ActiveSourceList>
+						<ActiveSource Name="Synth One" ID="{A489E14B-79BF-4479-8D11-D4ED67F9EC0F}" Platform="Linked"/>
+					</ActiveSourceList>
+				</Sound>
+			</ChildrenList>
+		</WorkUnit>
+	</Containers>
+</WwiseDocument>

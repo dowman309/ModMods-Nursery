@@ -1,0 +1,561 @@
+{
+ "SoundBanksInfo": {
+  "Platform": "Windows",
+  "BasePlatform": "Windows",
+  "SchemaVersion": "16",
+  "SoundBankVersion": "176",
+  "SoundBanks": [
+   {
+    "Id": "3161908922",
+    "Type": "User",
+    "GUID": "{9E8D1A8F-6B62-4065-B8B1-A14EE8E63BA5}",
+    "Language": "SFX",
+    "Hash": "{20DEE41D-6074-78EA-6A6B-08B53F985366}",
+    "ObjectPath": "\\SoundBanks\\Default Work Unit\\Main",
+    "ShortName": "Main",
+    "Path": "Main.bnk",
+    "Media": [
+     {
+      "Id": "118785704",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MusicBox1-Synth3.mid",
+      "CachePath": "B9/{B92868D8-63CC-BC2D-CADC-C3F30A2501EF}.wem"
+     },
+     {
+      "Id": "151583662",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MusicBox1-Synth2.mid",
+      "CachePath": "75/{756327B4-D5B4-F325-8120-AACA9E02DCA7}.wem"
+     },
+     {
+      "Id": "273804497",
+      "Language": "SFX",
+      "Streaming": "false",
+      "Location": "Memory",
+      "ShortName": "MusicBox1-Synth1.mid",
+      "CachePath": "76/{765B0549-846B-9F19-3965-B539264FB3A6}.wem"
+     }
+    ],
+    "Plugins": {
+     "Custom": [
+      {
+       "Id": "141292016",
+       "Name": "Synth One",
+       "ObjectPath": "\\Containers\\SynthMB\\MBSynth1\\Synth One",
+       "GUID": "{5E7D9292-F3D8-4240-95D2-C215DDBB5145}",
+       "Color": "1",
+       "LibName": "Wwise Synth One",
+       "LibId": "9699330"
+      },
+      {
+       "Id": "539827724",
+       "Name": "Synth One",
+       "ObjectPath": "\\Containers\\SynthOneShots\\TestOneShot\\Synth One",
+       "GUID": "{A599ADF1-E726-42FD-8545-EFDACAA3B44D}",
+       "Color": "13",
+       "LibName": "Wwise Synth One",
+       "LibId": "9699330"
+      },
+      {
+       "Id": "633385054",
+       "Name": "Synth One",
+       "ObjectPath": "\\Containers\\SynthMB\\MBSynth3\\Synth One",
+       "GUID": "{A489E14B-79BF-4479-8D11-D4ED67F9EC0F}",
+       "Color": "1",
+       "LibName": "Wwise Synth One",
+       "LibId": "9699330"
+      },
+      {
+       "Id": "819266136",
+       "Name": "Synth One",
+       "ObjectPath": "\\Containers\\SynthMB\\MBSynth2\\Synth One",
+       "GUID": "{E6595D6C-42A5-4640-841C-BB1C0093FAF3}",
+       "Color": "1",
+       "LibName": "Wwise Synth One",
+       "LibId": "9699330"
+      }
+     ]
+    },
+    "Events": [
+     {
+      "Id": "2116836345",
+      "Name": "Mute_S1",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Mutes_MB1\\Mute_S1",
+      "GUID": "{9A4305ED-6717-4F59-8694-5D9C8B6F1B3F}",
+      "Color": "14",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2116836346",
+      "Name": "Mute_S2",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Mutes_MB1\\Mute_S2",
+      "GUID": "{DF69A71B-110C-46F7-A0E0-71B45223045C}",
+      "Color": "14",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2116836347",
+      "Name": "Mute_S3",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Mutes_MB1\\Mute_S3",
+      "GUID": "{78C65FD0-1948-4171-9779-4028FE5BC51B}",
+      "Color": "14",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3765299774",
+      "Name": "Pause_MB1",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Pause_MB1",
+      "GUID": "{8B36EE81-A909-424B-82F2-A5F953AA9BC5}",
+      "Color": "1",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "2272342376",
+      "Name": "Play_MB1",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Play_MB1",
+      "GUID": "{395B76D3-5ABF-460B-A1B2-C5C59710A2CF}",
+      "Color": "1",
+      "DurationType": "Infinite",
+      "MediaRefs": [
+       {
+        "Id": "118785704"
+       },
+       {
+        "Id": "151583662"
+       },
+       {
+        "Id": "273804497"
+       }
+      ],
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "141292016"
+        },
+        {
+         "Id": "633385054"
+        },
+        {
+         "Id": "819266136"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "4141769778",
+      "Name": "Play_OneShot",
+      "ObjectPath": "\\Events\\SynthOneShotEvents\\Play_OneShot",
+      "GUID": "{1146E432-DC1B-403A-B077-D267EFA51D7F}",
+      "Color": "13",
+      "DurationType": "Unknown",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "539827724"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "2413855016",
+      "Name": "Play_OS",
+      "ObjectPath": "\\Events\\SynthOneShotEvents\\Play_OS",
+      "GUID": "{81AABA78-401D-4681-93F1-70959DD21FE4}",
+      "Color": "13",
+      "DurationType": "Unknown",
+      "PluginRefs": {
+       "Custom": [
+        {
+         "Id": "539827724"
+        }
+       ]
+      }
+     },
+     {
+      "Id": "3648178659",
+      "Name": "Resume_MB1",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Resume_MB1",
+      "GUID": "{BEBBA607-710D-447E-839A-1CBF3AFCA4BA}",
+      "Color": "1",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3460496642",
+      "Name": "Unmute_S1",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Mutes_MB1\\Unmute_S1",
+      "GUID": "{2C2EA446-AC73-46BE-A3E7-EB2851D46229}",
+      "Color": "14",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3460496641",
+      "Name": "Unmute_S2",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Mutes_MB1\\Unmute_S2",
+      "GUID": "{F0A669D2-EC9F-4CE3-A07A-5BF02F567DF3}",
+      "Color": "14",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     },
+     {
+      "Id": "3460496640",
+      "Name": "Unmute_S3",
+      "ObjectPath": "\\Events\\MusicBoxEvents\\MBEvents\\Mutes_MB1\\Unmute_S3",
+      "GUID": "{E641A45D-45D9-427D-B4EB-48DF4AA8EB0C}",
+      "Color": "14",
+      "MaxAttenuation": "0",
+      "DurationType": "OneShot",
+      "DurationMin": "0",
+      "DurationMax": "0"
+     }
+    ],
+    "GameParameters": [
+     {
+      "Id": "10413577",
+      "Name": "S3_AttackParam",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_ADSRParams\\S3_AttackParam",
+      "GUID": "{3B8B35DD-4357-40E4-8175-9C1D065EBF55}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "2",
+      "DefaultValue": "0.01"
+     },
+     {
+      "Id": "43861799",
+      "Name": "OS_IMParam",
+      "ObjectPath": "\\Game Parameters\\OS_FMParams\\OS_IMParam",
+      "GUID": "{87989F7E-03E4-45D1-BC77-6502D497A60E}",
+      "Color": "10",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "262479060",
+      "Name": "S2_AttackParam",
+      "ObjectPath": "\\Game Parameters\\MB_S2Params\\S2_ADSRParams\\S2_AttackParam",
+      "GUID": "{7F3CA759-2EDB-44F4-9C67-1B1CE9931641}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "2",
+      "DefaultValue": "0.01"
+     },
+     {
+      "Id": "457201137",
+      "Name": "S2_RatioParam",
+      "ObjectPath": "\\Game Parameters\\MB_S2Params\\S2_RatioParam",
+      "GUID": "{2A3E7EC2-033D-4BA1-8324-00DAEC382E22}",
+      "Color": "8",
+      "Min": "-36",
+      "Max": "36",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "495913212",
+      "Name": "S3_ReleaseParam",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_ADSRParams\\S3_ReleaseParam",
+      "GUID": "{B33BB78D-9483-4B63-AE50-14419DA0948A}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "10",
+      "DefaultValue": "0.1"
+     },
+     {
+      "Id": "640408421",
+      "Name": "OS_AttackParam",
+      "ObjectPath": "\\Game Parameters\\OS_FMParams\\OS_ADSRParams\\OS_AttackParam",
+      "GUID": "{32B30E2F-C48F-4B58-8D64-05EF331E2CF8}",
+      "Color": "26",
+      "Min": "0",
+      "Max": "2",
+      "DefaultValue": "0.01"
+     },
+     {
+      "Id": "640557029",
+      "Name": "S3_CWaveTypeParam",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_CWaveTypeParam",
+      "GUID": "{7D93A172-F093-42C0-BF89-EEB69E1CCEDB}",
+      "Color": "5",
+      "Min": "0",
+      "Max": "4",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "733504135",
+      "Name": "S3_DecayParam",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_ADSRParams\\S3_DecayParam",
+      "GUID": "{5185285F-D4D1-4A4E-8817-8623F97032E5}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "5",
+      "DefaultValue": "0.1"
+     },
+     {
+      "Id": "980333359",
+      "Name": "S2_ReleaseParam",
+      "ObjectPath": "\\Game Parameters\\MB_S2Params\\S2_ADSRParams\\S2_ReleaseParam",
+      "GUID": "{2FA8124F-C174-4E59-8EF8-14515F9C739C}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "10",
+      "DefaultValue": "0.1"
+     },
+     {
+      "Id": "1059327262",
+      "Name": "S2_CWaveTypeParam",
+      "ObjectPath": "\\Game Parameters\\MB_S2Params\\S2_CWaveTypeParam",
+      "GUID": "{408EFA22-D664-4BCC-8E5C-97962E3BE851}",
+      "Color": "5",
+      "Min": "0",
+      "Max": "4",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "1190888467",
+      "Name": "S1_CWaveTypeParam",
+      "ObjectPath": "\\Game Parameters\\MB_S1Params\\S1_CWaveTypeParam",
+      "GUID": "{BAFA251A-E3EC-4C97-9C66-A1AE4CDC4907}",
+      "Color": "5",
+      "Min": "0",
+      "Max": "4",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "1484693079",
+      "Name": "OS_MWaveTypeParam",
+      "ObjectPath": "\\Game Parameters\\OS_FMParams\\OS_MWaveTypeParam",
+      "GUID": "{DBE55D33-335D-497A-A726-AE7AA47B6F83}",
+      "Color": "4",
+      "Min": "0",
+      "Max": "4",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "1702413214",
+      "Name": "S1_ReleaseParam",
+      "ObjectPath": "\\Game Parameters\\MB_S1Params\\S1_ADSRParams\\S1_ReleaseParam",
+      "GUID": "{EE99964F-6D8C-4184-AA34-B4DEAFD0F97B}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "10",
+      "DefaultValue": "0.1"
+     },
+     {
+      "Id": "1735956026",
+      "Name": "OS_RatioParam",
+      "ObjectPath": "\\Game Parameters\\OS_FMParams\\OS_RatioParam",
+      "GUID": "{63AAA645-4F6A-4C13-8278-3494D20DD3A5}",
+      "Color": "8",
+      "Min": "-36",
+      "Max": "36",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "1990767424",
+      "Name": "S1_RatioParam",
+      "ObjectPath": "\\Game Parameters\\MB_S1Params\\S1_RatioParam",
+      "GUID": "{6D85B8B3-E2C2-47C3-B452-E9453447FCD0}",
+      "Color": "8",
+      "Min": "-36",
+      "Max": "36",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2062641147",
+      "Name": "OS_DecayParam",
+      "ObjectPath": "\\Game Parameters\\OS_FMParams\\OS_ADSRParams\\OS_DecayParam",
+      "GUID": "{8EAB6081-AC0D-4E45-A854-9D485E7DC858}",
+      "Color": "26",
+      "Min": "0",
+      "Max": "5",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2269155584",
+      "Name": "S3_Volume",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_Volume",
+      "GUID": "{DD356E6E-9D8C-49DC-8675-B9EDED86A060}",
+      "Color": "1",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "100"
+     },
+     {
+      "Id": "2304086305",
+      "Name": "S1_IMParam",
+      "ObjectPath": "\\Game Parameters\\MB_S1Params\\S1_IMParam",
+      "GUID": "{BC5FB599-115E-4A25-95F9-2721ED7BDFA1}",
+      "Color": "10",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2570513792",
+      "Name": "OS_SustainParam",
+      "ObjectPath": "\\Game Parameters\\OS_FMParams\\OS_ADSRParams\\OS_SustainParam",
+      "GUID": "{96692621-2B3D-4799-BFDE-DD8B0F7FE833}",
+      "Color": "26",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "2888793062",
+      "Name": "S2_IMParam",
+      "ObjectPath": "\\Game Parameters\\MB_S2Params\\S2_IMParam",
+      "GUID": "{C1C57FB0-C57B-4BE0-B93E-18A659BC7ED4}",
+      "Color": "10",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "3009308356",
+      "Name": "S2_DecayParam",
+      "ObjectPath": "\\Game Parameters\\MB_S2Params\\S2_ADSRParams\\S2_DecayParam",
+      "GUID": "{F76455CB-0F68-4AEE-946E-1A8C8A3DDED2}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "5",
+      "DefaultValue": "0.1"
+     },
+     {
+      "Id": "3300495075",
+      "Name": "S3_IMParam",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_IMParam",
+      "GUID": "{A3F72385-4320-4B9A-8508-76AAA37B2E17}",
+      "Color": "10",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "3350690381",
+      "Name": "S1_DecayParam",
+      "ObjectPath": "\\Game Parameters\\MB_S1Params\\S1_ADSRParams\\S1_DecayParam",
+      "GUID": "{5E9282EF-976A-415B-A1D5-05D997EA0430}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "5",
+      "DefaultValue": "0.1"
+     },
+     {
+      "Id": "3415552737",
+      "Name": "OS_CWaveTypeParam",
+      "ObjectPath": "\\Game Parameters\\OS_FMParams\\OS_CWaveTypeParam",
+      "GUID": "{9206ECCB-FC1F-4DED-B4D6-AB1BA6240BB5}",
+      "Color": "5",
+      "Min": "0",
+      "Max": "4",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "3436971268",
+      "Name": "S3_SustainParam",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_ADSRParams\\S3_SustainParam",
+      "GUID": "{1EA15328-9F89-41ED-BE40-DE7C0275554D}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "100"
+     },
+     {
+      "Id": "3589518706",
+      "Name": "S1_SustainParam",
+      "ObjectPath": "\\Game Parameters\\MB_S1Params\\S1_ADSRParams\\S1_SustainParam",
+      "GUID": "{F77A93B4-B2C1-4AFA-91FF-F078CD5E5E34}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "100"
+     },
+     {
+      "Id": "3607656159",
+      "Name": "S1_AttackParam",
+      "ObjectPath": "\\Game Parameters\\MB_S1Params\\S1_ADSRParams\\S1_AttackParam",
+      "GUID": "{56556BE6-FDA0-45D9-8827-7E4AB1FB0625}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "2",
+      "DefaultValue": "0.01"
+     },
+     {
+      "Id": "3837419364",
+      "Name": "S2_MWaveTypeParam",
+      "ObjectPath": "\\Game Parameters\\MB_S2Params\\S2_MWaveTypeParam",
+      "GUID": "{8F2DFBA2-07C7-4042-80F0-22EE687C3019}",
+      "Color": "4",
+      "Min": "0",
+      "Max": "4",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "4061679504",
+      "Name": "OS_ReleaseParam",
+      "ObjectPath": "\\Game Parameters\\OS_FMParams\\OS_ADSRParams\\OS_ReleaseParam",
+      "GUID": "{31AAB20D-0C71-4727-A15E-06E488666BCF}",
+      "Color": "26",
+      "Min": "0",
+      "Max": "10",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "4070474391",
+      "Name": "S2_SustainParam",
+      "ObjectPath": "\\Game Parameters\\MB_S2Params\\S2_ADSRParams\\S2_SustainParam",
+      "GUID": "{372C4335-A170-4105-BFB9-8F3E24C62FB3}",
+      "Color": "14",
+      "Min": "0",
+      "Max": "100",
+      "DefaultValue": "100"
+     },
+     {
+      "Id": "4088943974",
+      "Name": "S3_RatioParam",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_RatioParam",
+      "GUID": "{6AC9AC60-AE52-4601-A801-DE829DB47088}",
+      "Color": "8",
+      "Min": "-36",
+      "Max": "36",
+      "DefaultValue": "0"
+     },
+     {
+      "Id": "4170538547",
+      "Name": "S3_MWaveTypeParam",
+      "ObjectPath": "\\Game Parameters\\MB_S3Params\\S3_MWaveTypeParam",
+      "GUID": "{6D99E10F-ABFF-44CF-BE67-0F27DD51F1FF}",
+      "Color": "4",
+      "Min": "0",
+      "Max": "4",
+      "DefaultValue": "0"
+     }
+    ]
+   }
+  ],
+  "FileHash": "{9B12300D-CE75-F795-E399-CEF2211FA0C2}"
+ }
+}
