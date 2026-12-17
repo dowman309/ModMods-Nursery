@@ -8,10 +8,13 @@ This repository holds the code for the Unity project of my game, ModMod's Nurser
     <td>
     </td>
     <td>
-          <img width="804" height="604" alt="first" src="GitAssets/first.png" />
+          <img width="2055" height="1155" alt="first" src="GitAssets/first.png" />
     </td>
-    <!-- <td>
-      <img width="800" height="588" alt="Screenshot 2026-12-02 212210" src="https://github.com/user-attachments/assets/8bdf2e48-0bd5-4ceb-b4f4-a1f86d0feb75" />
-    </td> -->
+    <td>
+          <img width="2047" height="1144" alt="second" src="GitAssets/second.png" />
+    </td>
+    <td>
+          <img width="2050" height="1150" alt="third" src="GitAssets/third.png" />
+    </td>
   </tr>
 </table>
